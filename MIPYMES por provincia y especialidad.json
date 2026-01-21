@@ -1,0 +1,20 @@
+{
+    "2022":{
+        "Pinar del Río":{"Comercio":12,"Industrias Manufactureras":59,"Transporte y Almacenamiento":3,"Construcción":24},
+        "Artemisa":{"Comercio":19,"Industrias Manufactureras":88,"Transporte y Almacenamiento":7,"Construcción":42},
+        "La Habana":{"Comercio":135,"Industrias Manufactureras":585,"Transporte y Almacenamiento":75,"Construcción":436},
+        "Mayabeque":{"Comercio":8,"Industrias Manufactureras":46,"Transporte y Almacenamiento":6,"Construcción":18},
+        "Matanzas":{"Comercio":14,"Industrias Manufactureras":92,"Transporte y Almacenamiento":4,"Construcción":82},
+        "Villa Clara":{"Comercio":20,"Industrias Manufactureras":146,"Transporte y Almacenamiento":5,"Construcción":57},
+        "Cienfuegos":{"Comercio":4,"Industrias Manufactureras":29,"Transporte y Almacenamiento":2,"Construcción":30},
+        "Sancti Spiritus":{"Comercio":9,"Industrias Manufactureras":80,"Transporte y Almacenamiento":1,"Construcción":37},
+        "Ciego de Ávila":{"Comercio":8,"Industrias Manufactureras":32,"Transporte y Almacenamiento":5,"Construcción":26},
+        "Camagüey":{"Comercio":7,"Industrias Manufactureras":78,"Transporte y Almacenamiento":1,"Construcción":28},
+        "Las Tunas":{"Comercio":10,"Industrias Manufactureras":50,"Transporte y Almacenamiento":9,"Construcción":11},
+        "Holguín":{"Comercio":25,"Industrias Manufactureras":101,"Transporte y Almacenamiento":10,"Construcción":90},
+        "Granma":{"Comercio":32,"Industrias Manufactureras":146,"Transporte y Almacenamiento":14,"Construcción":134},
+        "Santiago de Cuba":{"Comercio":21,"Industrias Manufactureras":104,"Transporte y Almacenamiento":11,"Construcción":74},
+        "Guantánamo":{"Comercio":13,"Industrias Manufactureras":75,"Transporte y Almacenamiento":9,"Construcción":18},
+        "Isla de la Juventud":{"Comercio":3,"Industrias Manufactureras":4,"Transporte y Almacenamiento":0,"Construcción":13}
+    }
+}

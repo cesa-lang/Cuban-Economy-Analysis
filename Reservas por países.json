@@ -1,0 +1,18 @@
+{
+    "Níquel":{
+        "Indonesia":21,
+        "Australia":20,
+        "Brasil":16,
+        "Rusia":6.9,
+        "Cuba":5.5
+    },
+    "Cobalto":{
+        "R.D. Congo":3.5,
+        "Australia":1.4,
+        "Indonesia":0.6,
+        "Cuba":0.5
+    },
+    "Petróleo":{
+        "Cuba":124
+    }
+}
